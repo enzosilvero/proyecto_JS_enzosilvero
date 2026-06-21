@@ -1,0 +1,173 @@
+body{
+    background-image:url(img/biblioteca_music.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.buscador {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#search {
+    padding: 8px 12px;
+    width: 90%;
+    border-radius: 5px;
+    border: 5px solid #474545;
+    font-size: 17px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.691); 
+    z-index: -1;  
+}
+
+.div-1{
+    padding-bottom: 5px;
+}
+
+h1 {
+    text-align: center;
+    font-family: sans-serif;
+    color: #191919;
+    background-color: rgb(229, 227, 216);
+    padding: 5px 10px;
+}
+
+h2 {
+    text-align: center;
+    font-family: sans-serif;
+    color: #fff;
+}
+
+.boton_nombre {
+    font-family: sans-serif;
+    font-size: 15px;
+    padding: 10px 20px;
+    background-color: #ffcc4d;
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    display: block;
+    box-shadow: 0 2px rgb(0, 0, 0, 0.25);
+    margin: 20px auto;
+}
+
+.boton_nombre:hover {
+    background-color: #ffb937;
+    box-shadow: 0 6px 18px rgb(0, 0, 0, 0.25);
+    transform: scale(1.2);
+}
+
+.boton_agregar {
+    font-family: sans-serif;
+    font-size: 15px;
+    padding: 5px 5px;
+    background-color: #fddf94;
+    color: #1b1b1b;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    display: block;
+    box-shadow: 0 2px rgb(0, 0, 0, 0.25);
+    margin: 20px auto;
+    
+}
+
+.boton_agregar:hover {
+    background-color: #ffb937;
+    box-shadow: 0 6px 18px rgb(0, 0, 0, 0.25);
+    transform: scale(1.2);
+}
+
+.img_musica{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+.item{
+    text-align: center;
+    color:#fff;
+    background-color: #19191934;
+    border-radius: 3px;
+    font-family: sans-serif;
+    transition: 0.5s ease;
+}
+
+.item:hover {
+    box-shadow: 0 6px 18px rgb(0, 0, 0, 0.25);
+    transform: scale(1.1);
+}
+
+.item p{
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.img_musica img{
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+
+#abrirCarrito {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #ffcc4d;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#carrito {
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    width: 300px;
+    background-color: #111;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    z-index: 999;
+}
+
+.oculto {
+    display: none;
+}
+
+.itemCarrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+}
+
+.btnQuitar {
+    background: red;
+    border: none;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+

@@ -1,0 +1,107 @@
+[
+{
+"id": 1,
+"titulo": "Abbey Road",
+"artista": "The Beatles",
+"precio": 50000,
+"imagen": "img/abbey_beatles.jpg"
+},
+{
+"id": 2,
+"titulo": "Back in Black",
+"artista": "AC/DC",
+"precio": 48000,
+"imagen": "img/back_acdc.png"
+},
+{
+"id": 3,
+"titulo": "Ballbreaker",
+"artista": "AC/DC",
+"precio": 45000,
+"imagen": "img/acdc_ballbreaker.jpg"
+},
+{
+"id": 4,
+"titulo": "Bad",
+"artista": "Michael Jackson",
+"precio": 55000,
+"imagen": "img/bad_michael_jackson.jpg"
+},
+{
+"id": 5,
+"titulo": "Canción Animal",
+"artista": "Soda Stereo",
+"precio": 35000,
+"imagen": "img/cancion_soda_stereo.jpg"
+},
+{
+"id": 6,
+"titulo": "Clics Modernos",
+"artista": "Charly García",
+"precio": 37000,
+"imagen": "img/clics_charly.jpg"
+},
+{
+"id": 7,
+"titulo": "El amor después del amor",
+"artista": "Fito Páez",
+"precio": 35000,
+"imagen": "img/el_amor_fito.jpg"
+},
+{
+"id": 8,
+"titulo": "GNX",
+"artista": "Kendrick Lamar",
+"precio": 50000,
+"imagen": "img/gnx_kendrick.jpg"
+},
+{
+"id": 9,
+"titulo": "Master of Puppets",
+"artista": "Metallica",
+"precio": 87000,
+"imagen": "img/master_metallica.jpg"
+},
+{
+"id": 10,
+"titulo": "Morning Glory",
+"artista": "Oasis",
+"precio": 90000,
+"imagen": "img/morning_oasis.jpg"
+},
+{
+"id": 11,
+"titulo": "Clase B",
+"artista": "Mujer Cebra",
+"precio": 25000,
+"imagen": "img/mujer_cebra.jpg"
+},
+{
+"id": 12,
+"titulo": "Oktubre",
+"artista": "Patricio Rey y sus Redonditos de Ricota",
+"precio": 65000,
+"imagen": "img/oktubre_patricio.jpg"
+},
+{
+"id": 13,
+"titulo": "Papota",
+"artista": "Catriel & Paco Amoroso",
+"precio": 45000,
+"imagen": "img/papota_catriel.jpg"
+},
+{
+"id": 14,
+"titulo": "Tercer Arco",
+"artista": "Los Piojos",
+"precio": 47000,
+"imagen": "img/tercer_arco_los_piojos.jpg"
+},
+{
+"id": 15,
+"titulo": "The Dark Side of the Moon",
+"artista": "Pink Floyd",
+"precio": 67000,
+"imagen": "img/the_dark_pinkfloyd.jpg"
+}
+]
